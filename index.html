@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery</title>
+
+</head>
+
+<body>
+    <h1>this is jQuery</h1>
+    <h2>this is jQuery multi</h2>
+    <div>
+
+    </div>
+    <input type="text">
+
+    <button>click</button>
+
+    <br><br><br><br><br>
+    <input type="text" placeholder="number 1" class="num1"><br>
+    <input type="text" placeholder="number 2" class="num2"><br>
+    <button class="addbtn">Add</button><br>
+    <h2>Result:<span id="adding"></span></h2>
+
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function () {
+            // $("h1").css("color", "blue")
+            // $("h2").css({
+            //     "background-color": "red",
+            //     "color": "white"
+            // })
+            // $("h2").text("thank u")
+            // $("div").html("<h1>this is append </h1>")
+            // $("input").val("thank u")
+            // $("input").on("focus", function () {
+            //     $(this).css("background", "red")
+            // })
+            // $("button").click(function () {
+            //     // $("input").val("ji thik ache")
+
+            //     $inputFieldValue = $("input").val()
+            //     $("div").text($inputFieldValue)
+
+
+            // })
+
+            // $("h2").click(function () {
+            //     $(this).css("color", "black")
+            // })
+
+
+            $(".addbtn").click(function () {
+                $num1Value = $(".num1").val()
+                $num2Value = $(".num2").val()
+                $sum = parseFloat($num1Value) + parseFloat($num2Value)
+                console.log($sum)
+                $("#adding").text($sum)
+
+            })
+
+        })
+    </script>
+</body>
+
+</html>
