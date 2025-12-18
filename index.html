@@ -9,7 +9,7 @@
 </head>
 
 <body>
-    <h1>this is jQuery</h1>
+    <!-- <h1>this is jQuery</h1>
     <h2>this is jQuery multi</h2>
     <div>
 
@@ -22,9 +22,14 @@
     <input type="text" placeholder="number 1" class="num1"><br>
     <input type="text" placeholder="number 2" class="num2"><br>
     <button class="addbtn">Add</button><br>
-    <h2>Result:<span id="adding"></span></h2>
+    <h2>Result:<span id="adding"></span></h2> -->
 
+    <div class="main">
 
+    </div>
+    <button class="add">ADD</button>
+    <button class="remove">Remove</button>
+    <button class="clear">clear</button>
 
 
 
@@ -56,13 +61,22 @@
             // })
 
 
-            $(".addbtn").click(function () {
-                $num1Value = $(".num1").val()
-                $num2Value = $(".num2").val()
-                $sum = parseFloat($num1Value) + parseFloat($num2Value)
-                console.log($sum)
-                $("#adding").text($sum)
+            // $(".addbtn").click(function () {
+            //     $num1Value = $(".num1").val()
+            //     $num2Value = $(".num2").val()
+            //     $sum = parseFloat($num1Value) + parseFloat($num2Value)
+            //     console.log($sum)
+            //     $("#adding").text($sum)
 
+            // })
+            $(".add").click(function () {
+                $(".main").append("<h2>line added</h2>")
+            })
+            $(".remove").click(function () {
+                $(".main h2:last-child").remove()
+            })
+            $(".clear").click(function () {
+                $("h2").remove()
             })
 
         })
