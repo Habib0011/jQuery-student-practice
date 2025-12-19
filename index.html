@@ -5,7 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>jQuery</title>
+    <style>
+        .addColor {
+            color: red;
+            font-size: 25px;
+        }
 
+        .beauty {
+            box-shadow: 2px 4px 8px;
+            border-radius: 40px;
+        }
+    </style>
 </head>
 
 <body>
@@ -30,6 +40,8 @@
     <button class="add">ADD</button>
     <button class="remove">Remove</button>
     <button class="clear">clear</button>
+
+    <h1>this is h2</h1>
 
 
 
@@ -76,9 +88,19 @@
                 $(".main h2:last-child").remove()
             })
             $(".clear").click(function () {
-                $("h2").remove()
-            })
+                // $("h2").remove()
+                $("h1").removeClass("addColor")
+                $("h1").css({
+                    "color": "tomato",
+                    "border": "2px solid red"
 
+                }).toggleClass("beauty").fadeOut(1000).fadeIn(500)
+            })
+            $("h1").click(function () {
+                // $(this).addClass("addColor")
+                $(this).toggleClass("addColor")
+
+            })
         })
     </script>
 </body>
