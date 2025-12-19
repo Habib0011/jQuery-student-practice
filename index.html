@@ -43,11 +43,36 @@
 
     <h1>this is h2</h1>
 
+    <form action="" id="mainForm" novalidate>
+        <p>Name <input type="text" required id="inputField"></p>
+        <p id="nameError"></p>
+        <input type="submit" value="submit">
+    </form>
+
 
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <script>
         $(document).ready(function () {
+
+            $("#mainForm").submit(function (e) {
+                e.preventDefault();
+                let valid = true
+                let nameField = $("#inputField").val()
+                if (nameField == "") {
+                    $("#nameError").text("please name is require")
+                    valid = false
+                }
+                else {
+                    $("#nameError").text("")
+                }
+                if (valid) {
+                    alert("submited Name :" + "\n" + nameField)
+                }
+
+            })
+
+
             // $("h1").css("color", "blue")
             // $("h2").css({
             //     "background-color": "red",
